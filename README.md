@@ -5,7 +5,7 @@
 </div>
 
 ## 🚀 Now Building
-- 🔭 Currently working on [**CLI Battleships**]() — School project for creating a CLI battleships in **C#**
+- 🔭 Currently working on [**CLI Battleships**](https://github.com/verexxed/CLI-Battleships) — School project for creating a CLI battleships in **C#**
 - 🌱 Learning **Web development**
 - 📫 Reach me at **verexxed@gmail.com**
 
