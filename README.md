@@ -8,9 +8,8 @@
 - 🔭 Currently working on [**CLI Battleships**]() — School project for creating a CLI battleships in **C#**
 - 🌱 Learning **Web development**
 - 📫 Reach me at **verexxed@gmail.com**
-<br>
 
-## Skills
+## 🧠 Skills
 
 **Languages** <br>
 <img width="48" height="48" alt="icons8-java-48" src="https://github.com/user-attachments/assets/5a3d7384-34f0-4767-b02c-04ff0e47f01d" /><img width="48" height="48" alt="icons8-javascript-48" src="https://github.com/user-attachments/assets/6a601ace-1f8a-4e36-9180-ed5b35e0d9ef" />
@@ -30,6 +29,7 @@
 **Working towards** <br>
 <img width="48" height="48" alt="react" src="https://github.com/user-attachments/assets/c6f3da39-f0ef-477f-a54e-51b599f060d4" />
 
+<br>
 
 ## 📊 GitHub Snapshot
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=verexxed&show_icons=true&include_all_commits=true&theme=nightowl)](https://github-stats-extended.vercel.app/api?username=verexxed&show_icons=true&include_all_commits=true&theme=nightowl) [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=verexxed&layout=compact&langs_count=4&theme=nightowl)](https://github-stats-extended.vercel.app/api/top-langs?username=verexxed&layout=compact&langs_count=4&theme=nightowl)
